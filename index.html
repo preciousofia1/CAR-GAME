@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pink Racer | Silent Pause Edition</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="ui-layer">
+        <div id="scoreboard">
+            <span class="label">SCORE</span>
+            <span id="score-val">0</span>
+        </div>
+        <div id="question-box">READY?</div>
+        <button id="pause-btn">||</button>
+    </div>
+
+    <div id="start-screen" class="screen">
+        <div class="menu-content">
+            <h1 class="title">🏎️PINK RACER🩷</h1>
+            <button id="start-btn" class="main-btn">START ENGINE</button>
+        </div>
+    </div>
+
+    <div id="pause-screen" class="screen" style="display:none; background: rgba(0,0,0,0.7);">
+        <div class="menu-content">
+            <h1 class="title">PAUSED</h1>
+            <button id="resume-btn" class="main-btn">RESUME</button>
+        </div>
+    </div>
+
+    <div id="end-screen" class="screen" style="display:none;">
+        <div class="menu-content">
+            <h1 id="final-res"></h1>
+            <button id="restart-btn" class="main-btn">PLAY AGAIN</button>
+        </div>
+    </div>
+
+    <canvas id="gameCanvas"></canvas>
+
+    <div class="controls">
+        <button id="btn-left" class="nav-btn">◀</button>
+        <button id="btn-right" class="nav-btn">▶</button>
+    </div>
+
+    <audio id="bgMusic" loop src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"></audio>
+    <audio id="correctSound" src="https://www.myinstants.com/media/sounds/level-up-191.mp3"></audio>
+    <audio id="buzzerSound" src="https://www.myinstants.com/media/sounds/wrong-answer-buzzer.mp3"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
